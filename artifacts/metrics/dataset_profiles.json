@@ -1,0 +1,1140 @@
+{
+  "ibm_telco": {
+    "dataset": "ibm_telco",
+    "rows": 7043,
+    "columns": 21,
+    "duplicate_rows": 0,
+    "column_profiles": [
+      {
+        "column": "customerID",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 7043,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "3186-AJIEK": 1,
+          "7590-VHVEG": 1,
+          "5575-GNVDE": 1,
+          "8775-CEBBJ": 1,
+          "2823-LKABH": 1,
+          "7398-LXGYX": 1,
+          "1035-IPQPU": 1,
+          "7203-OYKCT": 1,
+          "1699-HPSBG": 1,
+          "9837-FWLCH": 1
+        }
+      },
+      {
+        "column": "gender",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "Male": 3555,
+          "Female": 3488
+        }
+      },
+      {
+        "column": "SeniorCitizen",
+        "raw_dtype": "int64",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.1621468124378816,
+        "std": 0.3686116056100131,
+        "max": 1.0
+      },
+      {
+        "column": "Partner",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 3641,
+          "Yes": 3402
+        }
+      },
+      {
+        "column": "Dependents",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 4933,
+          "Yes": 2110
+        }
+      },
+      {
+        "column": "tenure",
+        "raw_dtype": "int64",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 73,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 29.0,
+        "mean": 32.37114865824223,
+        "std": 24.55948102309446,
+        "max": 72.0
+      },
+      {
+        "column": "PhoneService",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "Yes": 6361,
+          "No": 682
+        }
+      },
+      {
+        "column": "MultipleLines",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 3390,
+          "Yes": 2971,
+          "No phone service": 682
+        }
+      },
+      {
+        "column": "InternetService",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "Fiber optic": 3096,
+          "DSL": 2421,
+          "No": 1526
+        }
+      },
+      {
+        "column": "OnlineSecurity",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 3498,
+          "Yes": 2019,
+          "No internet service": 1526
+        }
+      },
+      {
+        "column": "OnlineBackup",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 3088,
+          "Yes": 2429,
+          "No internet service": 1526
+        }
+      },
+      {
+        "column": "DeviceProtection",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 3095,
+          "Yes": 2422,
+          "No internet service": 1526
+        }
+      },
+      {
+        "column": "TechSupport",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 3473,
+          "Yes": 2044,
+          "No internet service": 1526
+        }
+      },
+      {
+        "column": "StreamingTV",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 2810,
+          "Yes": 2707,
+          "No internet service": 1526
+        }
+      },
+      {
+        "column": "StreamingMovies",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 2785,
+          "Yes": 2732,
+          "No internet service": 1526
+        }
+      },
+      {
+        "column": "Contract",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "Month-to-month": 3875,
+          "Two year": 1695,
+          "One year": 1473
+        }
+      },
+      {
+        "column": "PaperlessBilling",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "Yes": 4171,
+          "No": 2872
+        }
+      },
+      {
+        "column": "PaymentMethod",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "Electronic check": 2365,
+          "Mailed check": 1612,
+          "Bank transfer (automatic)": 1544,
+          "Credit card (automatic)": 1522
+        }
+      },
+      {
+        "column": "MonthlyCharges",
+        "raw_dtype": "float64",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1585,
+        "kind": "numeric",
+        "min": 18.25,
+        "median": 70.35,
+        "mean": 64.76169246059918,
+        "std": 30.090047097678493,
+        "max": 118.75
+      },
+      {
+        "column": "TotalCharges",
+        "raw_dtype": "object",
+        "non_null_count": 7032,
+        "missing_or_blank_count": 11,
+        "missing_pct": 0.156,
+        "unique_count": 6531,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "20.2": 11,
+          " ": 11,
+          "19.75": 9,
+          "19.65": 8,
+          "19.9": 8,
+          "20.05": 8,
+          "19.55": 7,
+          "45.3": 7,
+          "19.45": 6,
+          "20.25": 6
+        }
+      },
+      {
+        "column": "Churn",
+        "raw_dtype": "object",
+        "non_null_count": 7043,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 5174,
+          "Yes": 1869
+        }
+      }
+    ]
+  },
+  "cell2cell": {
+    "dataset": "cell2cell",
+    "rows": 51047,
+    "columns": 58,
+    "duplicate_rows": 0,
+    "column_profiles": [
+      {
+        "column": "CustomerID",
+        "raw_dtype": "int64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 51047,
+        "kind": "numeric",
+        "min": 3000002.0,
+        "median": 3201534.0,
+        "mean": 3201956.877818481,
+        "std": 116905.56166604787,
+        "max": 3399994.0
+      },
+      {
+        "column": "Churn",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 36336,
+          "Yes": 14711
+        }
+      },
+      {
+        "column": "MonthlyRevenue",
+        "raw_dtype": "float64",
+        "non_null_count": 50891,
+        "missing_or_blank_count": 156,
+        "missing_pct": 0.306,
+        "unique_count": 12665,
+        "kind": "numeric",
+        "min": -6.17,
+        "median": 48.46,
+        "mean": 58.83449234638738,
+        "std": 44.507335653607704,
+        "max": 1223.38
+      },
+      {
+        "column": "MonthlyMinutes",
+        "raw_dtype": "float64",
+        "non_null_count": 50891,
+        "missing_or_blank_count": 156,
+        "missing_pct": 0.306,
+        "unique_count": 2719,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 366.0,
+        "mean": 525.6534161246586,
+        "std": 529.8710628347103,
+        "max": 7359.0
+      },
+      {
+        "column": "TotalRecurringCharge",
+        "raw_dtype": "float64",
+        "non_null_count": 50891,
+        "missing_or_blank_count": 156,
+        "missing_pct": 0.306,
+        "unique_count": 214,
+        "kind": "numeric",
+        "min": -11.0,
+        "median": 45.0,
+        "mean": 46.830087834784145,
+        "std": 23.84887070093902,
+        "max": 400.0
+      },
+      {
+        "column": "DirectorAssistedCalls",
+        "raw_dtype": "float64",
+        "non_null_count": 50891,
+        "missing_or_blank_count": 156,
+        "missing_pct": 0.306,
+        "unique_count": 146,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 0.25,
+        "mean": 0.8952290188834963,
+        "std": 2.228546017308867,
+        "max": 159.39
+      },
+      {
+        "column": "OverageMinutes",
+        "raw_dtype": "float64",
+        "non_null_count": 50891,
+        "missing_or_blank_count": 156,
+        "missing_pct": 0.306,
+        "unique_count": 746,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 3.0,
+        "mean": 40.02778487355328,
+        "std": 96.58807592111577,
+        "max": 4321.0
+      },
+      {
+        "column": "RoamingCalls",
+        "raw_dtype": "float64",
+        "non_null_count": 50891,
+        "missing_or_blank_count": 156,
+        "missing_pct": 0.306,
+        "unique_count": 530,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 1.2362441296103437,
+        "std": 9.81829380565356,
+        "max": 1112.4
+      },
+      {
+        "column": "PercChangeMinutes",
+        "raw_dtype": "float64",
+        "non_null_count": 50680,
+        "missing_or_blank_count": 367,
+        "missing_pct": 0.719,
+        "unique_count": 2262,
+        "kind": "numeric",
+        "min": -3875.0,
+        "median": -5.0,
+        "mean": -11.547908445146014,
+        "std": 257.5147723188633,
+        "max": 5192.0
+      },
+      {
+        "column": "PercChangeRevenues",
+        "raw_dtype": "float64",
+        "non_null_count": 50680,
+        "missing_or_blank_count": 367,
+        "missing_pct": 0.719,
+        "unique_count": 2899,
+        "kind": "numeric",
+        "min": -1107.7,
+        "median": -0.3,
+        "mean": -1.1919850039463298,
+        "std": 39.5749152605706,
+        "max": 2483.5
+      },
+      {
+        "column": "DroppedCalls",
+        "raw_dtype": "float64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 285,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 3.0,
+        "mean": 6.011489411718612,
+        "std": 9.043955458892793,
+        "max": 221.7
+      },
+      {
+        "column": "BlockedCalls",
+        "raw_dtype": "float64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 373,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 1.0,
+        "mean": 4.085672027739142,
+        "std": 10.946904606254291,
+        "max": 384.3
+      },
+      {
+        "column": "UnansweredCalls",
+        "raw_dtype": "float64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 840,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 16.3,
+        "mean": 28.28898074323662,
+        "std": 38.87619422834866,
+        "max": 848.7
+      },
+      {
+        "column": "CustomerCareCalls",
+        "raw_dtype": "float64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 185,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 1.8689991576390386,
+        "std": 5.096137719886602,
+        "max": 327.3
+      },
+      {
+        "column": "ThreewayCalls",
+        "raw_dtype": "float64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 78,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.29883832546476774,
+        "std": 1.1682765678328164,
+        "max": 66.0
+      },
+      {
+        "column": "ReceivedCalls",
+        "raw_dtype": "float64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 6121,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 52.8,
+        "mean": 114.80012145669679,
+        "std": 166.48589648609544,
+        "max": 2692.4
+      },
+      {
+        "column": "OutboundCalls",
+        "raw_dtype": "float64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 787,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 13.7,
+        "mean": 25.37771465512175,
+        "std": 35.20914665694113,
+        "max": 644.3
+      },
+      {
+        "column": "InboundCalls",
+        "raw_dtype": "float64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 472,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 2.0,
+        "mean": 8.1781044919388,
+        "std": 16.665877814169427,
+        "max": 519.3
+      },
+      {
+        "column": "PeakCallsInOut",
+        "raw_dtype": "float64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1839,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 62.0,
+        "mean": 90.54951515270243,
+        "std": 104.94747037789894,
+        "max": 2090.7
+      },
+      {
+        "column": "OffPeakCallsInOut",
+        "raw_dtype": "float64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1669,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 35.7,
+        "mean": 67.6507904480185,
+        "std": 92.75269863869471,
+        "max": 1474.7
+      },
+      {
+        "column": "DroppedBlockedCalls",
+        "raw_dtype": "float64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 447,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 5.3,
+        "mean": 10.158003408623426,
+        "std": 15.555283795839735,
+        "max": 411.7
+      },
+      {
+        "column": "CallForwardingCalls",
+        "raw_dtype": "float64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 31,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.012276921268634788,
+        "std": 0.5941683328703551,
+        "max": 81.3
+      },
+      {
+        "column": "CallWaitingCalls",
+        "raw_dtype": "float64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 223,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 0.3,
+        "mean": 1.8405038493936963,
+        "std": 5.585128828706138,
+        "max": 212.7
+      },
+      {
+        "column": "MonthsInService",
+        "raw_dtype": "int64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 56,
+        "kind": "numeric",
+        "min": 6.0,
+        "median": 16.0,
+        "mean": 18.756263835289047,
+        "std": 9.800137524690847,
+        "max": 61.0
+      },
+      {
+        "column": "UniqueSubs",
+        "raw_dtype": "int64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 15,
+        "kind": "numeric",
+        "min": 1.0,
+        "median": 1.0,
+        "mean": 1.5321566399592532,
+        "std": 1.223384233345503,
+        "max": 196.0
+      },
+      {
+        "column": "ActiveSubs",
+        "raw_dtype": "int64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 12,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 1.0,
+        "mean": 1.3543401179305345,
+        "std": 0.6754767028851467,
+        "max": 53.0
+      },
+      {
+        "column": "ServiceArea",
+        "raw_dtype": "object",
+        "non_null_count": 51023,
+        "missing_or_blank_count": 24,
+        "missing_pct": 0.047,
+        "unique_count": 747,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "NYCBRO917": 1684,
+          "HOUHOU281": 1510,
+          "DALDAL214": 1498,
+          "NYCMAN917": 1182,
+          "APCFCH703": 783,
+          "DALFTW817": 782,
+          "SANSAN210": 724,
+          "APCSIL301": 670,
+          "SANAUS512": 612,
+          "SFROAK510": 605
+        }
+      },
+      {
+        "column": "Handsets",
+        "raw_dtype": "float64",
+        "non_null_count": 51046,
+        "missing_or_blank_count": 1,
+        "missing_pct": 0.002,
+        "unique_count": 23,
+        "kind": "numeric",
+        "min": 1.0,
+        "median": 1.0,
+        "mean": 1.8056458880225679,
+        "std": 1.3311727978849386,
+        "max": 24.0
+      },
+      {
+        "column": "HandsetModels",
+        "raw_dtype": "float64",
+        "non_null_count": 51046,
+        "missing_or_blank_count": 1,
+        "missing_pct": 0.002,
+        "unique_count": 13,
+        "kind": "numeric",
+        "min": 1.0,
+        "median": 1.0,
+        "mean": 1.5587509305332445,
+        "std": 0.9059322342395159,
+        "max": 15.0
+      },
+      {
+        "column": "CurrentEquipmentDays",
+        "raw_dtype": "float64",
+        "non_null_count": 51046,
+        "missing_or_blank_count": 1,
+        "missing_pct": 0.002,
+        "unique_count": 1438,
+        "kind": "numeric",
+        "min": -5.0,
+        "median": 329.0,
+        "mean": 380.5458410061513,
+        "std": 253.8019822985445,
+        "max": 1812.0
+      },
+      {
+        "column": "AgeHH1",
+        "raw_dtype": "float64",
+        "non_null_count": 50138,
+        "missing_or_blank_count": 909,
+        "missing_pct": 1.781,
+        "unique_count": 43,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 36.0,
+        "mean": 31.338126770114485,
+        "std": 22.094635117797626,
+        "max": 99.0
+      },
+      {
+        "column": "AgeHH2",
+        "raw_dtype": "float64",
+        "non_null_count": 50138,
+        "missing_or_blank_count": 909,
+        "missing_pct": 1.781,
+        "unique_count": 43,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 21.144142167617375,
+        "std": 23.931367685667126,
+        "max": 99.0
+      },
+      {
+        "column": "ChildrenInHH",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 38679,
+          "Yes": 12368
+        }
+      },
+      {
+        "column": "HandsetRefurbished",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 43956,
+          "Yes": 7091
+        }
+      },
+      {
+        "column": "HandsetWebCapable",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "Yes": 46046,
+          "No": 5001
+        }
+      },
+      {
+        "column": "TruckOwner",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 41524,
+          "Yes": 9523
+        }
+      },
+      {
+        "column": "RVOwner",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 46894,
+          "Yes": 4153
+        }
+      },
+      {
+        "column": "Homeownership",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "Known": 33987,
+          "Unknown": 17060
+        }
+      },
+      {
+        "column": "BuysViaMailOrder",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 32596,
+          "Yes": 18451
+        }
+      },
+      {
+        "column": "RespondsToMailOffers",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 31821,
+          "Yes": 19226
+        }
+      },
+      {
+        "column": "OptOutMailings",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 50295,
+          "Yes": 752
+        }
+      },
+      {
+        "column": "NonUSTravel",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 48168,
+          "Yes": 2879
+        }
+      },
+      {
+        "column": "OwnsComputer",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 41583,
+          "Yes": 9464
+        }
+      },
+      {
+        "column": "HasCreditCard",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "Yes": 34503,
+          "No": 16544
+        }
+      },
+      {
+        "column": "RetentionCalls",
+        "raw_dtype": "int64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.03720101083315376,
+        "std": 0.20648287505567076,
+        "max": 4.0
+      },
+      {
+        "column": "RetentionOffersAccepted",
+        "raw_dtype": "int64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.018277273884851217,
+        "std": 0.14245837105330436,
+        "max": 3.0
+      },
+      {
+        "column": "NewCellphoneUser",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 41223,
+          "Yes": 9824
+        }
+      },
+      {
+        "column": "NotNewCellphoneUser",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 44012,
+          "Yes": 7035
+        }
+      },
+      {
+        "column": "ReferralsMadeBySubscriber",
+        "raw_dtype": "int64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 13,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.05206966129253433,
+        "std": 0.3075917416796378,
+        "max": 35.0
+      },
+      {
+        "column": "IncomeGroup",
+        "raw_dtype": "int64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 10,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 5.0,
+        "mean": 4.324524457852568,
+        "std": 3.138236346129134,
+        "max": 9.0
+      },
+      {
+        "column": "OwnsMotorcycle",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 50368,
+          "Yes": 679
+        }
+      },
+      {
+        "column": "AdjustmentsToCreditRating",
+        "raw_dtype": "int64",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 15,
+        "kind": "numeric",
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.05391110153388054,
+        "std": 0.3831470247936312,
+        "max": 25.0
+      },
+      {
+        "column": "HandsetPrice",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 16,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "Unknown": 28982,
+          "30": 7328,
+          "150": 4115,
+          "130": 2105,
+          "80": 1960,
+          "10": 1928,
+          "60": 1776,
+          "200": 1266,
+          "100": 1235,
+          "40": 249
+        }
+      },
+      {
+        "column": "MadeCallToRetentionTeam",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "No": 49302,
+          "Yes": 1745
+        }
+      },
+      {
+        "column": "CreditRating",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 7,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "2-High": 18993,
+          "1-Highest": 8522,
+          "3-Good": 8410,
+          "5-Low": 6499,
+          "4-Medium": 5357,
+          "7-Lowest": 2114,
+          "6-VeryLow": 1152
+        }
+      },
+      {
+        "column": "PrizmCode",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "Other": 24655,
+          "Suburban": 16378,
+          "Town": 7589,
+          "Rural": 2425
+        }
+      },
+      {
+        "column": "Occupation",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 8,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "Other": 37637,
+          "Professional": 8755,
+          "Crafts": 1519,
+          "Clerical": 986,
+          "Self": 879,
+          "Retired": 733,
+          "Student": 381,
+          "Homemaker": 157
+        }
+      },
+      {
+        "column": "MaritalStatus",
+        "raw_dtype": "object",
+        "non_null_count": 51047,
+        "missing_or_blank_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "kind": "categorical_or_text",
+        "top_values": {
+          "Unknown": 19700,
+          "Yes": 18651,
+          "No": 12696
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+dataset,track,stage,model,imbalance,calibration,cv_pr_auc,cv_brier,test_pr_auc,test_brier,test_roc_auc,test_f1_churn,test_accuracy_secondary,test_raw_pr_auc,test_raw_brier,test_precision_churn,test_recall_churn,is_selected_downstream
+ibm_telco,within_dataset_native,baseline_reference,logistic_regression,none,none,0.6608,0.1349,0.6371,0.1375,0.8423,0.5782,0.7991,,,,,
+ibm_telco,within_dataset_native,baseline_reference,decision_tree,none,none,0.6297,0.1423,0.6298,0.1385,0.836,0.5434,0.7949,,,,,
+ibm_telco,within_dataset_native,portfolio_best_per_family,logistic_regression,none,none,0.6611,0.1349,0.6352,0.1378,0.8419,0.5786,0.7984,0.6352,0.1378,0.65,0.5214,False
+ibm_telco,within_dataset_native,portfolio_best_per_family,random_forest,none,none,0.6619,0.1347,0.6521,0.1362,0.8424,0.5749,0.7984,0.6521,0.1362,0.6531,0.5134,False
+ibm_telco,within_dataset_native,portfolio_best_per_family,xgboost,none,none,0.6668,0.1339,0.6622,0.1353,0.846,0.5937,0.8077,0.6622,0.1353,0.6758,0.5294,True
+ibm_telco,within_dataset_native,portfolio_best_per_family,lightgbm,class_weight,platt,0.6478,0.1372,0.6546,0.1366,0.8423,0.5719,0.7991,0.6546,0.158,0.6585,0.5053,False

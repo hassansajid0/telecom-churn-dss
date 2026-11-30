@@ -1,0 +1,7 @@
+dataset,track,stage,model,imbalance,calibration,cv_pr_auc,cv_brier,test_pr_auc,test_brier,test_roc_auc,test_f1_churn,test_accuracy_secondary,test_raw_pr_auc,test_raw_brier,test_precision_churn,test_recall_churn,is_selected_downstream
+cell2cell,within_dataset_native,baseline_reference,logistic_regression,none,none,0.3828,0.1982,0.3804,0.1986,0.615,0.0679,0.712,,,,,
+cell2cell,within_dataset_native,baseline_reference,decision_tree,none,none,0.4003,0.1955,0.3898,0.1963,0.6276,0.1545,0.716,,,,,
+cell2cell,within_dataset_native,portfolio_best_per_family,logistic_regression,none,isotonic,0.3783,0.198,0.3748,0.1983,0.6152,0.0094,0.7122,0.3804,0.1986,0.5833,0.0048,False
+cell2cell,within_dataset_native,portfolio_best_per_family,random_forest,none,platt,0.4442,0.1897,0.4348,0.1912,0.6617,0.1478,0.7188,0.4348,0.1919,0.5831,0.0846,False
+cell2cell,within_dataset_native,portfolio_best_per_family,xgboost,none,none,0.4609,0.1876,0.4553,0.1884,0.6764,0.2048,0.7224,0.4553,0.1884,0.5868,0.1241,True
+cell2cell,within_dataset_native,portfolio_best_per_family,lightgbm,none,none,0.4575,0.188,0.4545,0.1887,0.673,0.2039,0.7224,0.4545,0.1887,0.5874,0.1234,False

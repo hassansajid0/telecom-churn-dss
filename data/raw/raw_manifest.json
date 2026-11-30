@@ -1,0 +1,24 @@
+{
+  "ibm_telco": {
+    "path": "C:\\Users\\Hassan's\\Downloads\\project\\telecom-churn-dss\\data\\raw\\ibm_telco_churn.csv",
+    "source_url": "existing_local_raw_copy",
+    "sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+    "rows": 7043,
+    "columns": 21,
+    "churn_distribution": {
+      "No": 5174,
+      "Yes": 1869
+    }
+  },
+  "cell2cell": {
+    "path": "C:\\Users\\Hassan's\\Downloads\\project\\telecom-churn-dss\\data\\raw\\cell2cell_churn.csv",
+    "source_url": "existing_local_raw_copy",
+    "sha256": "3f6b8ff0b8e8f5975aa0de9f1f54967e6c8cb867a9bec6cbb64f4c8990f9a645",
+    "rows": 51047,
+    "columns": 58,
+    "churn_distribution": {
+      "No": 36336,
+      "Yes": 14711
+    }
+  }
+}
